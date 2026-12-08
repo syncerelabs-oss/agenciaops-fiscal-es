@@ -1,0 +1,45 @@
+{
+  "name": "agenciaops-fiscal-es",
+  "version": "1.0.0",
+  "description": "Motor ligero sin dependencias con 11 presets fiscales ES/LatAm (IVA/IGV, IRPF, ISR RESICO, ReteFuente), formato de moneda, enlaces de WhatsApp y guarda MODO_ENVIO para n8n y Google Apps Script.",
+  "main": "agenciaops_fiscal.js",
+  "scripts": {
+    "test": "node test_fiscal.js",
+    "example": "node examples.js"
+  },
+  "keywords": [
+    "n8n",
+    "google-apps-script",
+    "facturacion",
+    "iva",
+    "irpf",
+    "resico",
+    "retefuente",
+    "igv",
+    "espana",
+    "latam",
+    "agencias",
+    "whatsapp"
+  ],
+  "author": "SYNCERELABS LLC <iris@mail.syncerelabs.com>",
+  "license": "MIT",
+  "homepage": "https://agenciaops-kit.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syncerelabs-oss/agenciaops-fiscal-es.git"
+  },
+  "bugs": {
+    "url": "https://github.com/syncerelabs-oss/agenciaops-fiscal-es/issues",
+    "email": "iris@mail.syncerelabs.com"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "agenciaops_fiscal.js",
+    "examples.js",
+    "test_fiscal.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
